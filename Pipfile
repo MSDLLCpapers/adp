@@ -1,0 +1,19 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+pandas = "~=2.2.1"
+numpy = "~=1.26.4"
+scipy = "~=1.12.0"
+
+[dev-packages]
+
+[pipenv]
+allow_prereleases = true
+
+[requires]
+python_version = "3.11.9"
+jupyterlab = "*"
+notebook= "*"

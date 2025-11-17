@@ -1,0 +1,4 @@
+animal,pk_model,parent_weight,bioavailability,absorption_rate_constant,human_fraction_unbound,animal_fraction_unbound,target_concentration,in_vitro_potency_uM,pk_target,tau,time_t,is_single_dose,animal_v1_L_per_kg,animal_v2_L_per_kg,animal_cl_L_per_hr_per_kg,animal_cl2_L_per_hr_per_kg
+RAT,one_comp,450.5,0.85,0.5,0.1,0.15,1.0,0.05,Ctrough,24.0,24.0,False,2.5,,0.8,
+DOG,two_comp,550.8,0.75,0.8,0.08,0.12,2.5,0.1,Cssavg,12.0,12.0,False,1.8,1.2,0.5,0.3
+MONKEY,one_comp,400.0,0.9,0.6,0.15,0.2,0.5,0.02,Cssavg,24.0,4.0,True,2.0,,0.6,
