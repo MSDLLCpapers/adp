@@ -50,7 +50,7 @@ Traditional approaches to preclinical PK data analysis typically use **noncompar
 
 ### The ADP Solution
 
-ADP addresses these challenges by enabling **automated and efficient large-scale compartmental modeling and simulation** for discovery compound triaging. Working in conjunction with the Compartmental PK (CPK) tool for automated PK data fitting, ADP performs:
+ADP addresses these challenges by enabling **automated and efficient large-scale compartmental modeling and simulation** for discovery compound triaging. Working in conjunction with the [Compartmental PK (CPK) tool](https://github.com/MSDLLCpapers/cpk) for automated PK data fitting, ADP performs:
 
 1. **Automated translation**: Scaling animal PK parameters to human using allometric scaling with protein binding correction
 2. **Compartmental simulation**: Predicting human dose through one- and two-compartmental model simulations
