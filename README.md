@@ -1,6 +1,7 @@
 # Automated Dose Prediction (ADP) Library
 
-A Python library for preclinical human dose projection based on pharmacokinetic (PK) data and compound properties using compartmental models and allometric scaling.
+A Python library for preclinical human dose projection based on pharmacokinetic (PK) data and compound properties using compartmental models and allometric scaling, in support of the publication **Large-Scale Compartmental Model-Based Study of Preclinical Pharmacokinetic Data and Its Impact on Compound Triaging in Drug Discovery** at https://pubs.acs.org/doi/10.1021/acs.molpharmaceut.4c00813.  
+
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
